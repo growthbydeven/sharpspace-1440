@@ -4,6 +4,16 @@ A native macOS menu-bar app that gives a real 1080p monitor a bigger,
 HiDPI-rendered workspace — up to a fake 2560×1440 — with a Liquid Glass UI.
 
 
+## Install (easy way)
+
+1. Download the **DMG** from [Releases](https://github.com/growthbydeven/sharpspace-1440/releases/latest).
+2. Open it, drag **SharpSpace1440** into **Applications**.
+3. First launch only: **right-click the app → Open** (it is ad-hoc
+   signed, not notarised, so macOS asks once).
+4. Click the display icon in the menu bar and pick a workspace.
+
+macOS 14+ · Apple Silicon + Intel (universal) · Liquid Glass on macOS 26+.
+
 Built and tested on:
 
 - **Monitor:** Samsung C27R50 / LC27R500, 27" curved VA, **1920×1080 @ 60Hz**, HDMI 1.4, ~81 ppi
@@ -44,7 +54,7 @@ For 6-hour work at arm's length on 81 ppi, start with
 **Balanced**. Try Fake 1440p to see the space, but expect
 small, slightly soft text — that is physics, not a bug.
 
-## Build + run (on the MacBook)
+## Build from source (optional)
 
 1. Unzip, open the folder.
 2. Double-click **`build.command`** (if macOS says it is not executable, run `chmod +x build.command` once in Terminal).

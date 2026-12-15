@@ -1,3 +1,6 @@
 *.app/
+*.dmg
+dmg-staging/
+.build-arch/
 AppIcon.iconset/
 .DS_Store
